@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Profissional - Sobrancelhas Perfeitas</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Tela de login melhorada com senha -->
+    <div id="loginModal" class="modal" style="display: block;">
+        <div class="modal-content">
+            <h2>🔒 Acesso Profissional</h2>
+            <p class="subtitle">Digite a senha para acessar o painel</p>
+            <!-- Adicionado onsubmit diretamente no form -->
+            <form id="loginForm" onsubmit="checkPassword(event)">
+                <div class="form-group">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" placeholder="Digite a senha" required autofocus>
+                    <small style="color: #666; margin-top: 8px; display: block;">Senha padrão: 1234</small>
+                </div>
+                <button type="submit" class="btn-primary">Entrar no Painel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Conteúdo do painel -->
+    <div id="professionalPanel" style="display: none;">
+        <div class="container">
+            <div class="header">
+                <a href="index.html" class="back-btn">← Voltar</a>
+                <h1>Painel do Profissional</h1>
+                <p class="subtitle">Gerencie seus agendamentos</p>
+            </div>
+
+            <!-- Estatísticas -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalBookings">0</div>
+                    <div class="stat-label">Agendamentos Ativos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="todayBookings">0</div>
+                    <div class="stat-label">Hoje</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="weekBookings">0</div>
+                    <div class="stat-label">Esta Semana</div>
+                </div>
+            </div>
+
+            <!-- Lista de Agendamentos -->
+            <div class="bookings-list">
+                <div class="bookings-header">
+                    <h2>Agendamentos por Horário</h2>
+                    <button class="btn-secondary" onclick="clearAllBookings()">Limpar Todos</button>
+                </div>
+                
+                <!-- Visão geral da semana -->
+                <div class="schedule-overview">
+                    <h3>Visão Geral da Semana</h3>
+                    <div id="weekOverview"></div>
+                </div>
+
+                <h3 style="margin-top: 2rem;">Lista Detalhada</h3>
+                <div id="bookingsList">
+                    <!-- Será preenchido pelo JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/jss/script.js"></script>
+</body>
+</html>

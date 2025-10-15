@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Horário - Sobrancelhas Perfeitas</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="index.html" class="back-btn">← Voltar</a>
+            <h1>Escolha seu Horário</h1>
+            <p class="subtitle">Selecione o melhor dia e horário para você</p>
+        </div>
+
+        <!-- Tabela de Horários -->
+        <div class="schedule-container">
+            <div class="schedule-table" id="scheduleTable">
+                <!-- Será preenchido pelo JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Agendamento -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Confirme seu Agendamento</h2>
+            <p class="modal-info" id="selectedSlot"></p>
+            
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="clientName">Nome Completo</label>
+                    <input type="text" id="clientName" required placeholder="Digite seu nome">
+                </div>
+                
+                <div class="form-group">
+                    <label for="clientPhone">Telefone</label>
+                    <input type="tel" id="clientPhone" required placeholder="(00) 00000-0000">
+                </div>
+                
+                <button type="submit" class="btn-primary">Confirmo o meu Agendamento</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
